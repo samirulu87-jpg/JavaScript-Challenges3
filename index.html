@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <link rel="stylesheet" href="styles.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="bodycard">
+    <h2>Course 3!</h2>
+    </div>
+    <br>
+    <div class="bodycard2">
+    <button class="purple-button" onclick="btnPressed()">Clicker!</button>
+        <p class="clicks">Clicks: <span id="clicks">0</span></p>
+    </div>
+    <br>
+     <div class="bodycard2">
+        <h2>Splitting the Bill</h2>
+            <input type="number" class="Dinnertip" id="total" placeholder="Enter Dinner Total">
+        <br>
+            <input type="number"  class="Dinnertip" id="tip" placeholder="Enter Tip Total">
+        <br>
+            <input type="number"  class="Dinnertip" id="people" placeholder="Enter Number of People">
+        <br>
+        <p>Total for each person: <output id="output">0</output></p>
+    </div>
+    <br>
+    <div class="bodycard2">
+        <h2>Random Quote Generator!</h2>
+        <output id="quoteoutput">What quote will I show you today?</output>
+        <br>
+        <br>
+        <button id="purple-button">New Quote!</button>
+    </div>
+    <br>
+     <div class="bodycard2">
+        <h2>List Aplication</h2>
+         <div>
+        <form onsubmit="return false">
+          <label for="product">List item</label>
+          <input type="text" id="product" autocomplete="off" />
+          <input type="submit" onclick="addProduct(event)"value="Add" />
+        </form>
+      </div>
+      <div id="listoutput"></div>
+    </div>
+</div>
+<br>
+     <div class="bodycard2">
+  <h2>Current time!</h2>
+        <p id="clock">--:--:--</p>
+    </div>
+</body>
+<script src="script.js"></script>
+</html>
